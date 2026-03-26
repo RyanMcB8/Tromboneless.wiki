@@ -1,1 +1,1 @@
-[WidgetsDiagram.drawio](https://github.com/user-attachments/files/26280457/WidgetsDiagram.drawio)
+![Widget_Header_UML_Diagram](https://github.com/user-attachments/files/26280539/WidgetsDiagram.pdf)
